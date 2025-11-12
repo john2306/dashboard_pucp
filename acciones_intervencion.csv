@@ -1,0 +1,381 @@
+﻿ID_Accion,ID_Estudiante,Fecha_Accion,Tipo_Intervencion,Estado_Intervencion,Responsable,Notas
+1,1,2025-09-15 17:39:59.347450,Consejería,Programada,Psicólogo C,
+2,2,2025-09-23 17:39:59.347450,Consejería,En Proceso,Bienestar D,
+3,4,2025-10-05 17:39:59.347450,Consejería,Completada,Psicólogo C,
+4,5,2025-09-28 17:39:59.347450,Mentoring,Completada,Psicólogo C,
+5,6,2025-11-10 17:39:59.347450,Mentoring,Completada,Psicólogo C,
+6,7,2025-09-18 17:39:59.347450,Mentoring,Completada,Coordinador A,
+7,8,2025-09-16 17:39:59.347450,Apoyo Financiero,Completada,Bienestar D,
+8,9,2025-09-24 17:39:59.347450,Consejería,Cancelada,Coordinador A,
+9,10,2025-10-06 17:39:59.347450,Seguimiento Psicológico,En Proceso,Tutor B,
+10,11,2025-10-18 17:39:59.347450,Seguimiento Psicológico,Completada,Coordinador A,
+11,12,2025-10-12 17:39:59.347450,Tutoría Académica,En Proceso,Tutor B,Seguimiento requerido
+12,13,2025-11-11 17:39:59.347450,Tutoría Académica,Programada,Bienestar D,
+13,16,2025-10-20 17:39:59.347450,Seguimiento Psicológico,En Proceso,Bienestar D,
+14,17,2025-10-23 17:39:59.347450,Consejería,Completada,Coordinador A,
+15,20,2025-09-24 17:39:59.347450,Mentoring,Completada,Coordinador A,Seguimiento requerido
+16,21,2025-10-18 17:39:59.347450,Seguimiento Psicológico,Completada,Psicólogo C,
+17,22,2025-09-18 17:39:59.347450,Seguimiento Psicológico,Programada,Tutor B,Seguimiento requerido
+18,23,2025-09-15 17:39:59.347450,Tutoría Académica,En Proceso,Psicólogo C,
+19,24,2025-09-19 17:39:59.347450,Consejería,Programada,Psicólogo C,
+20,26,2025-10-16 17:39:59.347450,Seguimiento Psicológico,Programada,Bienestar D,
+21,27,2025-10-08 17:39:59.347450,Mentoring,Completada,Coordinador A,
+22,28,2025-09-25 17:39:59.347450,Mentoring,En Proceso,Bienestar D,
+23,29,2025-09-25 17:39:59.347450,Apoyo Financiero,Completada,Coordinador A,
+24,31,2025-10-08 17:39:59.347450,Mentoring,Programada,Bienestar D,
+25,32,2025-09-21 17:39:59.347450,Seguimiento Psicológico,En Proceso,Bienestar D,Seguimiento requerido
+26,33,2025-10-04 17:39:59.347450,Seguimiento Psicológico,Completada,Bienestar D,
+27,34,2025-09-15 17:39:59.347450,Mentoring,Programada,Tutor B,Seguimiento requerido
+28,35,2025-10-28 17:39:59.347450,Tutoría Académica,En Proceso,Bienestar D,Seguimiento requerido
+29,36,2025-10-11 17:39:59.347450,Consejería,Programada,Tutor B,
+30,37,2025-10-28 17:39:59.347450,Seguimiento Psicológico,Completada,Bienestar D,
+31,38,2025-10-25 17:39:59.347450,Mentoring,Cancelada,Coordinador A,
+32,40,2025-10-15 17:39:59.347450,Mentoring,Completada,Tutor B,
+33,41,2025-10-11 17:39:59.347450,Seguimiento Psicológico,Cancelada,Coordinador A,
+34,42,2025-11-10 17:39:59.347450,Apoyo Financiero,Completada,Coordinador A,
+35,43,2025-10-18 17:39:59.347450,Consejería,Completada,Coordinador A,
+36,44,2025-10-21 17:39:59.347450,Seguimiento Psicológico,Completada,Tutor B,
+37,45,2025-09-30 17:39:59.347450,Mentoring,En Proceso,Psicólogo C,Seguimiento requerido
+38,46,2025-09-29 17:39:59.347450,Apoyo Financiero,En Proceso,Tutor B,Seguimiento requerido
+39,47,2025-09-21 17:39:59.347450,Seguimiento Psicológico,Completada,Psicólogo C,
+40,48,2025-10-17 17:39:59.347450,Consejería,Programada,Tutor B,
+41,49,2025-09-26 17:39:59.347450,Apoyo Financiero,Programada,Bienestar D,
+42,50,2025-11-01 17:39:59.347450,Mentoring,Completada,Psicólogo C,
+43,51,2025-09-19 17:39:59.347450,Tutoría Académica,Programada,Bienestar D,Seguimiento requerido
+44,52,2025-10-13 17:39:59.347450,Consejería,Cancelada,Psicólogo C,
+45,53,2025-09-14 17:39:59.347450,Apoyo Financiero,Completada,Tutor B,
+46,54,2025-11-03 17:39:59.347450,Seguimiento Psicológico,En Proceso,Tutor B,Seguimiento requerido
+47,55,2025-10-03 17:39:59.347450,Seguimiento Psicológico,Completada,Psicólogo C,Seguimiento requerido
+48,56,2025-10-08 17:39:59.347450,Apoyo Financiero,Completada,Bienestar D,
+49,58,2025-11-10 17:39:59.347450,Seguimiento Psicológico,Programada,Coordinador A,Seguimiento requerido
+50,60,2025-09-14 17:39:59.347450,Apoyo Financiero,Completada,Psicólogo C,
+51,63,2025-10-17 17:39:59.347450,Consejería,Completada,Psicólogo C,
+52,64,2025-10-05 17:39:59.347450,Seguimiento Psicológico,Programada,Bienestar D,
+53,65,2025-10-06 17:39:59.347450,Consejería,Programada,Coordinador A,
+54,66,2025-09-30 17:39:59.347450,Mentoring,Programada,Psicólogo C,Seguimiento requerido
+55,67,2025-11-10 17:39:59.347450,Mentoring,Programada,Coordinador A,
+56,68,2025-11-06 17:39:59.347450,Mentoring,Programada,Coordinador A,Seguimiento requerido
+57,69,2025-10-01 17:39:59.347450,Mentoring,Completada,Tutor B,Seguimiento requerido
+58,70,2025-10-15 17:39:59.347450,Seguimiento Psicológico,En Proceso,Bienestar D,
+59,71,2025-11-03 17:39:59.347450,Apoyo Financiero,Completada,Psicólogo C,
+60,72,2025-09-17 17:39:59.347450,Seguimiento Psicológico,En Proceso,Psicólogo C,
+61,73,2025-10-13 17:39:59.347450,Seguimiento Psicológico,En Proceso,Coordinador A,
+62,74,2025-10-31 17:39:59.347450,Consejería,Completada,Psicólogo C,
+63,75,2025-11-08 17:39:59.347450,Apoyo Financiero,Completada,Coordinador A,
+64,76,2025-10-26 17:39:59.347450,Tutoría Académica,En Proceso,Psicólogo C,
+65,77,2025-10-18 17:39:59.347450,Tutoría Académica,En Proceso,Bienestar D,
+66,78,2025-10-22 17:39:59.347450,Apoyo Financiero,Completada,Psicólogo C,
+67,80,2025-10-29 17:39:59.347450,Tutoría Académica,En Proceso,Coordinador A,Seguimiento requerido
+68,81,2025-10-13 17:39:59.347450,Apoyo Financiero,Programada,Coordinador A,
+69,84,2025-10-22 17:39:59.347450,Consejería,En Proceso,Psicólogo C,
+70,85,2025-10-21 17:39:59.347450,Consejería,Completada,Psicólogo C,
+71,86,2025-09-24 17:39:59.347450,Seguimiento Psicológico,Programada,Coordinador A,
+72,87,2025-09-16 17:39:59.347450,Tutoría Académica,Completada,Tutor B,Seguimiento requerido
+73,88,2025-10-18 17:39:59.347450,Apoyo Financiero,Completada,Tutor B,Seguimiento requerido
+74,89,2025-10-25 17:39:59.347450,Consejería,Completada,Psicólogo C,Seguimiento requerido
+75,90,2025-09-24 17:39:59.347450,Seguimiento Psicológico,En Proceso,Bienestar D,
+76,91,2025-09-19 17:39:59.347450,Tutoría Académica,En Proceso,Psicólogo C,Seguimiento requerido
+77,93,2025-10-16 17:39:59.347450,Tutoría Académica,En Proceso,Bienestar D,
+78,94,2025-10-26 17:39:59.347450,Tutoría Académica,En Proceso,Psicólogo C,
+79,95,2025-09-19 17:39:59.347450,Consejería,Completada,Coordinador A,
+80,96,2025-11-06 17:39:59.347450,Consejería,Completada,Psicólogo C,
+81,97,2025-10-12 17:39:59.347450,Tutoría Académica,Completada,Bienestar D,
+82,98,2025-11-10 17:39:59.347450,Consejería,Completada,Bienestar D,
+83,101,2025-09-25 17:39:59.347450,Tutoría Académica,Completada,Psicólogo C,
+84,102,2025-10-08 17:39:59.347450,Mentoring,En Proceso,Psicólogo C,
+85,103,2025-11-08 17:39:59.347450,Consejería,Cancelada,Tutor B,
+86,104,2025-10-20 17:39:59.347450,Apoyo Financiero,Programada,Psicólogo C,
+87,105,2025-10-28 17:39:59.347450,Consejería,Completada,Psicólogo C,Seguimiento requerido
+88,106,2025-10-01 17:39:59.347450,Tutoría Académica,En Proceso,Coordinador A,
+89,108,2025-11-07 17:39:59.347450,Apoyo Financiero,Completada,Bienestar D,
+90,109,2025-09-23 17:39:59.347450,Seguimiento Psicológico,En Proceso,Tutor B,
+91,110,2025-10-01 17:39:59.347450,Apoyo Financiero,Completada,Coordinador A,Seguimiento requerido
+92,111,2025-11-09 17:39:59.347450,Apoyo Financiero,Completada,Psicólogo C,Seguimiento requerido
+93,112,2025-09-24 17:39:59.347450,Consejería,Completada,Bienestar D,
+94,113,2025-11-10 17:39:59.347450,Apoyo Financiero,Completada,Psicólogo C,
+95,114,2025-10-27 17:39:59.347450,Apoyo Financiero,Programada,Psicólogo C,
+96,115,2025-10-30 17:39:59.347450,Tutoría Académica,Programada,Psicólogo C,
+97,117,2025-09-19 17:39:59.347450,Consejería,Cancelada,Psicólogo C,Seguimiento requerido
+98,118,2025-11-10 17:39:59.347450,Tutoría Académica,Completada,Bienestar D,
+99,119,2025-10-03 17:39:59.347450,Consejería,Completada,Coordinador A,Seguimiento requerido
+100,122,2025-11-02 17:39:59.347450,Seguimiento Psicológico,En Proceso,Psicólogo C,
+101,126,2025-10-27 17:39:59.347450,Apoyo Financiero,Programada,Psicólogo C,
+102,127,2025-11-03 17:39:59.347450,Consejería,En Proceso,Tutor B,Seguimiento requerido
+103,128,2025-10-12 17:39:59.347450,Apoyo Financiero,En Proceso,Tutor B,
+104,130,2025-09-30 17:39:59.347450,Apoyo Financiero,Programada,Bienestar D,Seguimiento requerido
+105,134,2025-11-04 17:39:59.347450,Mentoring,Programada,Psicólogo C,
+106,135,2025-10-06 17:39:59.347450,Tutoría Académica,En Proceso,Psicólogo C,
+107,136,2025-10-29 17:39:59.347450,Consejería,Completada,Psicólogo C,
+108,137,2025-10-13 17:39:59.347450,Seguimiento Psicológico,Programada,Bienestar D,
+109,138,2025-09-28 17:39:59.347450,Mentoring,Completada,Bienestar D,
+110,139,2025-10-26 17:39:59.347450,Tutoría Académica,Completada,Psicólogo C,
+111,140,2025-09-23 17:39:59.347450,Seguimiento Psicológico,En Proceso,Psicólogo C,
+112,141,2025-10-19 17:39:59.347450,Seguimiento Psicológico,Completada,Bienestar D,Seguimiento requerido
+113,142,2025-11-01 17:39:59.347450,Apoyo Financiero,Completada,Psicólogo C,
+114,143,2025-10-04 17:39:59.347450,Tutoría Académica,Programada,Coordinador A,
+115,144,2025-10-04 17:39:59.347450,Mentoring,Programada,Coordinador A,Seguimiento requerido
+116,145,2025-09-25 17:39:59.347450,Consejería,En Proceso,Bienestar D,Seguimiento requerido
+117,146,2025-09-27 17:39:59.347450,Consejería,Completada,Coordinador A,
+118,147,2025-11-04 17:39:59.347450,Mentoring,En Proceso,Tutor B,Seguimiento requerido
+119,148,2025-09-23 17:39:59.347450,Apoyo Financiero,En Proceso,Psicólogo C,
+120,149,2025-09-20 17:39:59.347450,Apoyo Financiero,Completada,Tutor B,
+121,150,2025-11-01 17:39:59.347450,Seguimiento Psicológico,Programada,Tutor B,Seguimiento requerido
+122,151,2025-10-23 17:39:59.347450,Tutoría Académica,Cancelada,Tutor B,Seguimiento requerido
+123,152,2025-11-05 17:39:59.347450,Seguimiento Psicológico,Programada,Coordinador A,
+124,153,2025-10-05 17:39:59.347450,Consejería,Completada,Psicólogo C,
+125,154,2025-11-10 17:39:59.347450,Mentoring,Programada,Psicólogo C,Seguimiento requerido
+126,155,2025-09-13 17:39:59.347450,Tutoría Académica,Programada,Bienestar D,
+127,156,2025-10-23 17:39:59.347450,Mentoring,Programada,Tutor B,
+128,157,2025-10-06 17:39:59.347450,Tutoría Académica,Cancelada,Coordinador A,
+129,158,2025-09-29 17:39:59.347450,Consejería,Programada,Tutor B,Seguimiento requerido
+130,159,2025-09-14 17:39:59.347450,Consejería,Completada,Tutor B,
+131,161,2025-10-18 17:39:59.347450,Tutoría Académica,Completada,Psicólogo C,Seguimiento requerido
+132,163,2025-10-17 17:39:59.347450,Apoyo Financiero,Completada,Bienestar D,Seguimiento requerido
+133,165,2025-09-27 17:39:59.347450,Tutoría Académica,En Proceso,Coordinador A,Seguimiento requerido
+134,166,2025-10-30 17:39:59.347450,Consejería,Cancelada,Psicólogo C,
+135,167,2025-11-07 17:39:59.347450,Mentoring,Completada,Tutor B,
+136,170,2025-10-05 17:39:59.347450,Seguimiento Psicológico,En Proceso,Psicólogo C,Seguimiento requerido
+137,171,2025-09-28 17:39:59.347450,Mentoring,Completada,Tutor B,
+138,176,2025-09-19 17:39:59.347450,Consejería,Cancelada,Coordinador A,
+139,177,2025-10-02 17:39:59.347450,Mentoring,Cancelada,Psicólogo C,
+140,178,2025-10-27 17:39:59.347450,Apoyo Financiero,En Proceso,Psicólogo C,Seguimiento requerido
+141,179,2025-11-05 17:39:59.347450,Apoyo Financiero,Completada,Psicólogo C,
+142,180,2025-09-28 17:39:59.347450,Tutoría Académica,En Proceso,Psicólogo C,Seguimiento requerido
+143,181,2025-09-23 17:39:59.347450,Mentoring,En Proceso,Psicólogo C,Seguimiento requerido
+144,182,2025-10-23 17:39:59.347450,Mentoring,Programada,Coordinador A,
+145,183,2025-09-18 17:39:59.347450,Consejería,Programada,Bienestar D,
+146,184,2025-09-29 17:39:59.347450,Tutoría Académica,Completada,Coordinador A,Seguimiento requerido
+147,185,2025-10-04 17:39:59.347450,Tutoría Académica,En Proceso,Psicólogo C,
+148,186,2025-09-21 17:39:59.347450,Mentoring,Programada,Tutor B,Seguimiento requerido
+149,187,2025-11-04 17:39:59.347450,Seguimiento Psicológico,En Proceso,Tutor B,
+150,189,2025-09-22 17:39:59.347450,Mentoring,En Proceso,Psicólogo C,
+151,190,2025-10-06 17:39:59.347450,Mentoring,Cancelada,Bienestar D,Seguimiento requerido
+152,192,2025-09-22 17:39:59.347450,Mentoring,Completada,Psicólogo C,
+153,193,2025-11-09 17:39:59.347450,Apoyo Financiero,En Proceso,Coordinador A,Seguimiento requerido
+154,194,2025-10-20 17:39:59.347450,Tutoría Académica,Completada,Bienestar D,
+155,196,2025-10-08 17:39:59.347450,Apoyo Financiero,En Proceso,Bienestar D,
+156,198,2025-10-15 17:39:59.347450,Seguimiento Psicológico,Completada,Coordinador A,Seguimiento requerido
+157,199,2025-09-30 17:39:59.347450,Consejería,Cancelada,Bienestar D,Seguimiento requerido
+158,200,2025-10-19 17:39:59.347450,Seguimiento Psicológico,En Proceso,Psicólogo C,
+159,201,2025-11-07 17:39:59.347450,Tutoría Académica,Completada,Psicólogo C,Seguimiento requerido
+160,202,2025-10-10 17:39:59.347450,Consejería,En Proceso,Tutor B,
+161,203,2025-10-01 17:39:59.347450,Seguimiento Psicológico,En Proceso,Coordinador A,
+162,204,2025-10-21 17:39:59.347450,Tutoría Académica,Completada,Bienestar D,
+163,205,2025-11-11 17:39:59.347450,Seguimiento Psicológico,Cancelada,Bienestar D,
+164,206,2025-09-18 17:39:59.347450,Consejería,En Proceso,Bienestar D,
+165,207,2025-10-16 17:39:59.347450,Consejería,Completada,Psicólogo C,
+166,208,2025-09-20 17:39:59.347450,Seguimiento Psicológico,Completada,Coordinador A,
+167,209,2025-10-11 17:39:59.347450,Apoyo Financiero,En Proceso,Psicólogo C,Seguimiento requerido
+168,210,2025-11-05 17:39:59.347450,Seguimiento Psicológico,En Proceso,Bienestar D,
+169,211,2025-10-15 17:39:59.347450,Seguimiento Psicológico,Completada,Psicólogo C,Seguimiento requerido
+170,212,2025-10-19 17:39:59.347450,Seguimiento Psicológico,En Proceso,Bienestar D,
+171,214,2025-10-02 17:39:59.347450,Apoyo Financiero,Programada,Bienestar D,
+172,215,2025-09-15 17:39:59.347450,Mentoring,Cancelada,Psicólogo C,
+173,216,2025-09-19 17:39:59.347450,Consejería,Completada,Bienestar D,
+174,220,2025-10-13 17:39:59.347450,Tutoría Académica,En Proceso,Psicólogo C,
+175,221,2025-09-27 17:39:59.347450,Consejería,Completada,Tutor B,
+176,223,2025-11-02 17:39:59.347450,Consejería,Programada,Psicólogo C,
+177,224,2025-10-15 17:39:59.347450,Mentoring,En Proceso,Tutor B,
+178,225,2025-10-31 17:39:59.347450,Consejería,Completada,Tutor B,Seguimiento requerido
+179,226,2025-09-26 17:39:59.347450,Consejería,Completada,Psicólogo C,Seguimiento requerido
+180,228,2025-10-09 17:39:59.347450,Apoyo Financiero,En Proceso,Coordinador A,Seguimiento requerido
+181,229,2025-10-01 17:39:59.347450,Apoyo Financiero,En Proceso,Coordinador A,
+182,230,2025-10-25 17:39:59.347450,Apoyo Financiero,Completada,Psicólogo C,
+183,232,2025-10-03 17:39:59.347450,Apoyo Financiero,En Proceso,Psicólogo C,
+184,234,2025-09-21 17:39:59.347450,Apoyo Financiero,Programada,Bienestar D,
+185,235,2025-09-14 17:39:59.347450,Tutoría Académica,En Proceso,Bienestar D,
+186,237,2025-10-08 17:39:59.347450,Mentoring,Completada,Psicólogo C,
+187,238,2025-09-23 17:39:59.347450,Seguimiento Psicológico,Programada,Coordinador A,
+188,239,2025-10-12 17:39:59.347450,Apoyo Financiero,Programada,Bienestar D,
+189,241,2025-10-13 17:39:59.347450,Mentoring,Programada,Bienestar D,
+190,244,2025-10-15 17:39:59.347450,Seguimiento Psicológico,En Proceso,Coordinador A,
+191,245,2025-09-20 17:39:59.347450,Consejería,En Proceso,Psicólogo C,
+192,246,2025-09-26 17:39:59.347450,Consejería,En Proceso,Coordinador A,
+193,247,2025-10-05 17:39:59.347450,Mentoring,En Proceso,Tutor B,
+194,249,2025-10-25 17:39:59.347450,Tutoría Académica,Completada,Bienestar D,
+195,252,2025-10-22 17:39:59.347450,Tutoría Académica,Programada,Bienestar D,
+196,257,2025-09-18 17:39:59.347450,Mentoring,En Proceso,Bienestar D,
+197,259,2025-10-27 17:39:59.347450,Tutoría Académica,Cancelada,Coordinador A,
+198,260,2025-09-19 17:39:59.347450,Tutoría Académica,Completada,Coordinador A,
+199,261,2025-09-13 17:39:59.347450,Consejería,Completada,Psicólogo C,
+200,262,2025-11-06 17:39:59.347450,Tutoría Académica,En Proceso,Bienestar D,
+201,263,2025-10-25 17:39:59.347450,Tutoría Académica,Programada,Tutor B,
+202,264,2025-09-16 17:39:59.347450,Mentoring,Completada,Psicólogo C,
+203,265,2025-10-14 17:39:59.347450,Tutoría Académica,Completada,Coordinador A,Seguimiento requerido
+204,266,2025-10-27 17:39:59.347450,Apoyo Financiero,Programada,Tutor B,
+205,267,2025-09-24 17:39:59.347450,Apoyo Financiero,En Proceso,Psicólogo C,
+206,268,2025-10-13 17:39:59.347450,Mentoring,Completada,Coordinador A,
+207,269,2025-10-06 17:39:59.347450,Apoyo Financiero,Programada,Tutor B,
+208,270,2025-10-03 17:39:59.347450,Consejería,En Proceso,Psicólogo C,Seguimiento requerido
+209,272,2025-09-30 17:39:59.347450,Mentoring,En Proceso,Tutor B,Seguimiento requerido
+210,273,2025-10-18 17:39:59.347450,Tutoría Académica,Completada,Coordinador A,
+211,274,2025-10-21 17:39:59.347450,Apoyo Financiero,Completada,Psicólogo C,Seguimiento requerido
+212,275,2025-11-10 17:39:59.347450,Consejería,Completada,Coordinador A,
+213,276,2025-10-11 17:39:59.347450,Mentoring,En Proceso,Bienestar D,
+214,277,2025-09-18 17:39:59.347450,Mentoring,Programada,Bienestar D,
+215,278,2025-10-22 17:39:59.347450,Tutoría Académica,En Proceso,Tutor B,Seguimiento requerido
+216,279,2025-10-31 17:39:59.347450,Seguimiento Psicológico,Completada,Bienestar D,Seguimiento requerido
+217,280,2025-10-11 17:39:59.347450,Apoyo Financiero,Completada,Coordinador A,
+218,281,2025-10-29 17:39:59.347450,Consejería,Cancelada,Tutor B,
+219,282,2025-10-20 17:39:59.347450,Mentoring,En Proceso,Psicólogo C,
+220,283,2025-09-21 17:39:59.347450,Apoyo Financiero,Completada,Coordinador A,
+221,284,2025-10-26 17:39:59.347450,Consejería,En Proceso,Psicólogo C,
+222,285,2025-10-21 17:39:59.347450,Consejería,Programada,Psicólogo C,
+223,287,2025-10-25 17:39:59.347450,Mentoring,En Proceso,Psicólogo C,Seguimiento requerido
+224,289,2025-09-16 17:39:59.347450,Apoyo Financiero,En Proceso,Psicólogo C,
+225,290,2025-10-04 17:39:59.347450,Consejería,Cancelada,Coordinador A,
+226,291,2025-09-28 17:39:59.347450,Mentoring,En Proceso,Bienestar D,Seguimiento requerido
+227,292,2025-09-16 17:39:59.347450,Apoyo Financiero,Cancelada,Coordinador A,Seguimiento requerido
+228,294,2025-10-25 17:39:59.347450,Apoyo Financiero,En Proceso,Bienestar D,Seguimiento requerido
+229,295,2025-10-07 17:39:59.347450,Mentoring,Programada,Psicólogo C,Seguimiento requerido
+230,296,2025-11-11 17:39:59.347450,Apoyo Financiero,Programada,Bienestar D,Seguimiento requerido
+231,298,2025-10-09 17:39:59.347450,Seguimiento Psicológico,Programada,Psicólogo C,Seguimiento requerido
+232,299,2025-10-30 17:39:59.347450,Consejería,En Proceso,Tutor B,Seguimiento requerido
+233,301,2025-11-06 17:39:59.347450,Consejería,Programada,Psicólogo C,Seguimiento requerido
+234,302,2025-10-27 17:39:59.347450,Apoyo Financiero,En Proceso,Bienestar D,
+235,303,2025-09-26 17:39:59.347450,Mentoring,Cancelada,Tutor B,Seguimiento requerido
+236,304,2025-10-16 17:39:59.347450,Tutoría Académica,Completada,Tutor B,
+237,305,2025-10-11 17:39:59.347450,Apoyo Financiero,Completada,Psicólogo C,
+238,306,2025-10-07 17:39:59.347450,Tutoría Académica,Programada,Coordinador A,
+239,309,2025-09-24 17:39:59.347450,Apoyo Financiero,En Proceso,Bienestar D,Seguimiento requerido
+240,310,2025-10-27 17:39:59.347450,Tutoría Académica,En Proceso,Tutor B,Seguimiento requerido
+241,311,2025-09-28 17:39:59.347450,Apoyo Financiero,Completada,Coordinador A,
+242,312,2025-10-12 17:39:59.347450,Mentoring,Programada,Psicólogo C,
+243,314,2025-10-01 17:39:59.347450,Tutoría Académica,En Proceso,Psicólogo C,
+244,315,2025-09-27 17:39:59.347450,Seguimiento Psicológico,Completada,Psicólogo C,
+245,316,2025-10-11 17:39:59.347450,Mentoring,En Proceso,Psicólogo C,
+246,317,2025-10-14 17:39:59.347450,Apoyo Financiero,Completada,Bienestar D,Seguimiento requerido
+247,319,2025-09-22 17:39:59.347450,Tutoría Académica,Programada,Tutor B,
+248,320,2025-11-10 17:39:59.347450,Consejería,En Proceso,Bienestar D,
+249,321,2025-11-06 17:39:59.347450,Mentoring,Completada,Tutor B,
+250,324,2025-10-24 17:39:59.347450,Tutoría Académica,En Proceso,Coordinador A,Seguimiento requerido
+251,325,2025-10-28 17:39:59.347450,Mentoring,En Proceso,Coordinador A,
+252,326,2025-10-17 17:39:59.347450,Tutoría Académica,Programada,Tutor B,
+253,327,2025-09-28 17:39:59.347450,Consejería,Completada,Psicólogo C,
+254,329,2025-10-27 17:39:59.347450,Seguimiento Psicológico,Cancelada,Coordinador A,Seguimiento requerido
+255,330,2025-10-23 17:39:59.347450,Consejería,Completada,Bienestar D,Seguimiento requerido
+256,332,2025-09-30 17:39:59.347450,Apoyo Financiero,Completada,Tutor B,
+257,333,2025-10-05 17:39:59.347450,Mentoring,En Proceso,Coordinador A,
+258,334,2025-10-19 17:39:59.347450,Seguimiento Psicológico,Programada,Tutor B,
+259,336,2025-10-12 17:39:59.347450,Mentoring,Programada,Psicólogo C,
+260,337,2025-10-07 17:39:59.347450,Tutoría Académica,Completada,Tutor B,Seguimiento requerido
+261,339,2025-10-09 17:39:59.347450,Apoyo Financiero,En Proceso,Coordinador A,Seguimiento requerido
+262,340,2025-10-20 17:39:59.347450,Apoyo Financiero,Completada,Tutor B,Seguimiento requerido
+263,341,2025-10-15 17:39:59.347450,Mentoring,Completada,Coordinador A,
+264,343,2025-09-25 17:39:59.347450,Apoyo Financiero,Cancelada,Coordinador A,Seguimiento requerido
+265,344,2025-10-07 17:39:59.347450,Mentoring,En Proceso,Coordinador A,Seguimiento requerido
+266,346,2025-10-21 17:39:59.347450,Tutoría Académica,En Proceso,Bienestar D,
+267,347,2025-10-20 17:39:59.347450,Tutoría Académica,En Proceso,Psicólogo C,
+268,348,2025-09-28 17:39:59.347450,Mentoring,En Proceso,Psicólogo C,Seguimiento requerido
+269,352,2025-10-13 17:39:59.347450,Consejería,Completada,Tutor B,
+270,353,2025-10-25 17:39:59.347450,Consejería,Programada,Tutor B,
+271,355,2025-10-23 17:39:59.347450,Tutoría Académica,Cancelada,Coordinador A,
+272,356,2025-10-26 17:39:59.347450,Seguimiento Psicológico,Cancelada,Psicólogo C,
+273,357,2025-10-28 17:39:59.347450,Consejería,Completada,Tutor B,Seguimiento requerido
+274,358,2025-11-04 17:39:59.347450,Mentoring,En Proceso,Tutor B,
+275,360,2025-09-26 17:39:59.347450,Tutoría Académica,Programada,Psicólogo C,
+276,361,2025-10-30 17:39:59.347450,Apoyo Financiero,En Proceso,Coordinador A,
+277,362,2025-10-22 17:39:59.347450,Apoyo Financiero,Programada,Tutor B,
+278,363,2025-11-04 17:39:59.347450,Consejería,En Proceso,Coordinador A,
+279,364,2025-09-25 17:39:59.347450,Seguimiento Psicológico,Programada,Psicólogo C,
+280,366,2025-10-08 17:39:59.347450,Consejería,Completada,Psicólogo C,Seguimiento requerido
+281,367,2025-09-24 17:39:59.347450,Seguimiento Psicológico,En Proceso,Tutor B,
+282,368,2025-09-28 17:39:59.347450,Consejería,Programada,Tutor B,
+283,369,2025-10-31 17:39:59.347450,Apoyo Financiero,En Proceso,Psicólogo C,
+284,370,2025-10-30 17:39:59.347450,Seguimiento Psicológico,Cancelada,Coordinador A,
+285,372,2025-10-29 17:39:59.347450,Apoyo Financiero,Completada,Coordinador A,
+286,373,2025-09-25 17:39:59.347450,Mentoring,En Proceso,Bienestar D,
+287,375,2025-10-12 17:39:59.347450,Mentoring,Completada,Psicólogo C,
+288,377,2025-10-25 17:39:59.347450,Tutoría Académica,Completada,Tutor B,Seguimiento requerido
+289,378,2025-09-26 17:39:59.347450,Apoyo Financiero,Completada,Psicólogo C,
+290,379,2025-10-05 17:39:59.347450,Apoyo Financiero,Programada,Tutor B,
+291,380,2025-09-24 17:39:59.347450,Tutoría Académica,Completada,Coordinador A,
+292,381,2025-10-09 17:39:59.347450,Mentoring,En Proceso,Tutor B,
+293,382,2025-10-04 17:39:59.347450,Mentoring,Completada,Bienestar D,
+294,383,2025-10-24 17:39:59.347450,Seguimiento Psicológico,En Proceso,Coordinador A,Seguimiento requerido
+295,384,2025-11-05 17:39:59.347450,Seguimiento Psicológico,Completada,Bienestar D,
+296,386,2025-09-19 17:39:59.347450,Mentoring,Cancelada,Psicólogo C,
+297,388,2025-10-30 17:39:59.347450,Consejería,Programada,Tutor B,
+298,389,2025-10-24 17:39:59.347450,Apoyo Financiero,Cancelada,Coordinador A,
+299,390,2025-10-28 17:39:59.347450,Seguimiento Psicológico,Programada,Tutor B,Seguimiento requerido
+300,391,2025-10-19 17:39:59.347450,Consejería,Programada,Bienestar D,
+301,393,2025-10-31 17:39:59.347450,Seguimiento Psicológico,En Proceso,Coordinador A,
+302,394,2025-10-23 17:39:59.347450,Tutoría Académica,Cancelada,Bienestar D,
+303,396,2025-11-11 17:39:59.347450,Apoyo Financiero,En Proceso,Coordinador A,
+304,398,2025-09-27 17:39:59.347450,Seguimiento Psicológico,Completada,Psicólogo C,
+305,399,2025-10-08 17:39:59.347450,Mentoring,Completada,Psicólogo C,Seguimiento requerido
+306,400,2025-11-03 17:39:59.347450,Tutoría Académica,Cancelada,Tutor B,
+307,401,2025-10-25 17:39:59.347450,Tutoría Académica,Completada,Bienestar D,
+308,403,2025-11-09 17:39:59.347450,Mentoring,Programada,Bienestar D,
+309,404,2025-11-08 17:39:59.347450,Tutoría Académica,En Proceso,Coordinador A,Seguimiento requerido
+310,406,2025-10-07 17:39:59.347450,Apoyo Financiero,Programada,Psicólogo C,Seguimiento requerido
+311,407,2025-10-24 17:39:59.347450,Seguimiento Psicológico,Completada,Tutor B,
+312,409,2025-09-28 17:39:59.347450,Tutoría Académica,Programada,Psicólogo C,Seguimiento requerido
+313,410,2025-11-03 17:39:59.347450,Apoyo Financiero,En Proceso,Bienestar D,
+314,411,2025-10-02 17:39:59.347450,Mentoring,Completada,Tutor B,Seguimiento requerido
+315,412,2025-09-17 17:39:59.347450,Seguimiento Psicológico,En Proceso,Psicólogo C,
+316,415,2025-09-24 17:39:59.347450,Mentoring,Completada,Psicólogo C,
+317,418,2025-10-11 17:39:59.347450,Seguimiento Psicológico,En Proceso,Coordinador A,
+318,419,2025-11-05 17:39:59.347450,Tutoría Académica,Programada,Coordinador A,
+319,420,2025-09-17 17:39:59.347450,Tutoría Académica,En Proceso,Bienestar D,
+320,421,2025-11-11 17:39:59.347450,Seguimiento Psicológico,En Proceso,Psicólogo C,
+321,423,2025-10-06 17:39:59.347450,Apoyo Financiero,Completada,Coordinador A,Seguimiento requerido
+322,426,2025-10-24 17:39:59.347450,Apoyo Financiero,En Proceso,Psicólogo C,
+323,427,2025-10-12 17:39:59.347450,Apoyo Financiero,En Proceso,Tutor B,Seguimiento requerido
+324,428,2025-10-12 17:39:59.347450,Consejería,Completada,Psicólogo C,
+325,429,2025-10-14 17:39:59.347450,Apoyo Financiero,Completada,Psicólogo C,
+326,430,2025-10-21 17:39:59.347450,Tutoría Académica,Completada,Bienestar D,
+327,432,2025-10-31 17:39:59.347450,Consejería,Cancelada,Tutor B,Seguimiento requerido
+328,433,2025-11-08 17:39:59.347450,Apoyo Financiero,Completada,Tutor B,Seguimiento requerido
+329,434,2025-10-26 17:39:59.347450,Tutoría Académica,En Proceso,Coordinador A,Seguimiento requerido
+330,435,2025-09-17 17:39:59.347450,Consejería,Completada,Tutor B,
+331,436,2025-10-12 17:39:59.347450,Tutoría Académica,En Proceso,Bienestar D,
+332,437,2025-11-04 17:39:59.347450,Seguimiento Psicológico,En Proceso,Coordinador A,
+333,438,2025-09-20 17:39:59.347450,Tutoría Académica,En Proceso,Psicólogo C,Seguimiento requerido
+334,439,2025-11-07 17:39:59.347450,Consejería,Programada,Tutor B,
+335,440,2025-10-17 17:39:59.347450,Apoyo Financiero,Programada,Psicólogo C,
+336,442,2025-10-11 17:39:59.347450,Consejería,Programada,Coordinador A,Seguimiento requerido
+337,443,2025-11-07 17:39:59.347450,Apoyo Financiero,Programada,Tutor B,Seguimiento requerido
+338,444,2025-10-06 17:39:59.347450,Apoyo Financiero,Completada,Coordinador A,
+339,445,2025-10-02 17:39:59.347450,Mentoring,Completada,Coordinador A,Seguimiento requerido
+340,446,2025-09-29 17:39:59.347450,Seguimiento Psicológico,Completada,Tutor B,
+341,449,2025-11-08 17:39:59.347450,Mentoring,Completada,Tutor B,
+342,450,2025-11-02 17:39:59.347450,Consejería,Programada,Coordinador A,Seguimiento requerido
+343,453,2025-11-02 17:39:59.347450,Mentoring,Completada,Bienestar D,
+344,454,2025-09-21 17:39:59.347450,Apoyo Financiero,En Proceso,Tutor B,Seguimiento requerido
+345,455,2025-10-06 17:39:59.347450,Consejería,Programada,Coordinador A,Seguimiento requerido
+346,456,2025-10-23 17:39:59.347450,Mentoring,Programada,Psicólogo C,
+347,458,2025-11-06 17:39:59.347450,Tutoría Académica,En Proceso,Psicólogo C,
+348,459,2025-10-27 17:39:59.347450,Seguimiento Psicológico,Programada,Tutor B,Seguimiento requerido
+349,460,2025-11-04 17:39:59.347450,Tutoría Académica,En Proceso,Tutor B,Seguimiento requerido
+350,461,2025-10-07 17:39:59.347450,Consejería,Programada,Psicólogo C,
+351,462,2025-09-24 17:39:59.347450,Mentoring,Programada,Coordinador A,Seguimiento requerido
+352,463,2025-10-16 17:39:59.347450,Apoyo Financiero,En Proceso,Coordinador A,
+353,464,2025-10-04 17:39:59.347450,Mentoring,Cancelada,Coordinador A,Seguimiento requerido
+354,465,2025-10-04 17:39:59.347450,Consejería,Programada,Bienestar D,
+355,466,2025-09-22 17:39:59.347450,Consejería,Programada,Tutor B,
+356,467,2025-10-03 17:39:59.347450,Consejería,Completada,Bienestar D,Seguimiento requerido
+357,468,2025-10-28 17:39:59.347450,Consejería,Completada,Bienestar D,
+358,470,2025-09-23 17:39:59.347450,Mentoring,En Proceso,Bienestar D,
+359,472,2025-10-09 17:39:59.347450,Tutoría Académica,Completada,Bienestar D,
+360,474,2025-10-18 17:39:59.347450,Apoyo Financiero,En Proceso,Coordinador A,
+361,475,2025-10-14 17:39:59.347450,Apoyo Financiero,Programada,Tutor B,
+362,476,2025-09-14 17:39:59.347450,Seguimiento Psicológico,En Proceso,Tutor B,
+363,477,2025-10-14 17:39:59.347450,Consejería,Completada,Bienestar D,
+364,478,2025-10-23 17:39:59.347450,Consejería,En Proceso,Tutor B,
+365,481,2025-09-17 17:39:59.347450,Consejería,Completada,Psicólogo C,
+366,482,2025-10-05 17:39:59.347450,Tutoría Académica,Programada,Coordinador A,
+367,484,2025-10-15 17:39:59.347450,Consejería,Completada,Tutor B,
+368,486,2025-10-23 17:39:59.347450,Seguimiento Psicológico,En Proceso,Coordinador A,
+369,487,2025-10-06 17:39:59.347450,Seguimiento Psicológico,En Proceso,Psicólogo C,
+370,488,2025-10-03 17:39:59.347450,Tutoría Académica,Completada,Coordinador A,Seguimiento requerido
+371,489,2025-11-08 17:39:59.347450,Consejería,Completada,Psicólogo C,Seguimiento requerido
+372,490,2025-10-03 17:39:59.347450,Mentoring,Programada,Bienestar D,
+373,492,2025-09-25 17:39:59.347450,Mentoring,Completada,Tutor B,
+374,493,2025-11-05 17:39:59.347450,Apoyo Financiero,Completada,Bienestar D,
+375,495,2025-09-24 17:39:59.347450,Tutoría Académica,Programada,Tutor B,
+376,496,2025-10-29 17:39:59.347450,Mentoring,Cancelada,Bienestar D,Seguimiento requerido
+377,497,2025-10-02 17:39:59.347450,Apoyo Financiero,Completada,Psicólogo C,Seguimiento requerido
+378,498,2025-10-29 17:39:59.347450,Seguimiento Psicológico,En Proceso,Tutor B,
+379,499,2025-10-26 17:39:59.347450,Apoyo Financiero,Programada,Bienestar D,
+380,500,2025-09-30 17:39:59.347450,Consejería,En Proceso,Coordinador A,Seguimiento requerido
